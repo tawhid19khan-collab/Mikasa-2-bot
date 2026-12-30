@@ -1,7 +1,128 @@
-🍪 FACEBOOK LOGIN COOKIES
-
-Bot-কে তোমার Facebook অ্যাকাউন্ট দিয়ে চালাতে চাইলে এখানে Facebook Login Cookie পেস্ট করো।
-
-🤖 চাইলে Deploy করার পর Agent-এর মাধ্যমেও Cookie দেওয়া যাবে—যদি সেই অপশনটি চালু থাকে।
-
-🔒 সতর্কতা: Cookie কখনো কারও সঙ্গে শেয়ার করবে না। এটি তোমার Facebook Password-এর মতোই গোপনীয়।
+[
+    {
+        "key": "dbln",
+        "value": "%7B%2261598464911470%22%3A%22MqeV8Yy9%22%7D",
+        "domain": "facebook.com",
+        "path": "/login/device-based/",
+        "hostOnly": false,
+        "creation": "2026-12-30T10:12:30.686Z",
+        "lastAccessed": "2026-12-30T10:12:30.687Z"
+    },
+    {
+        "key": "datr",
+        "value": "atY0a5wH2BBL86PQtW3CB_O3",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-30T10:12:30.687Z",
+        "lastAccessed": "2026-12-30T10:12:30.687Z"
+    },
+    {
+        "key": "sb",
+        "value": "atY0a8AzOtET7foMmRbbPniF",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-30T10:12:30.687Z",
+        "lastAccessed": "2026-12-30T10:12:30.687Z"
+    },
+    {
+        "key": "m_pixel_ratio",
+        "value": "1.4000000953674316",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-30T10:12:30.687Z",
+        "lastAccessed": "2026-12-30T10:12:30.687Z"
+    },
+    {
+        "key": "c_user",
+        "value": "61598464911470",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-30T10:12:30.687Z",
+        "lastAccessed": "2026-12-30T10:12:30.687Z"
+    },
+    {
+        "key": "xs",
+        "value": "15%3ArwYa_px5g8HRkA%3A2%3A1798624895%3A-1%3A-1",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-30T10:12:30.687Z",
+        "lastAccessed": "2026-12-30T10:12:30.687Z"
+    },
+    {
+        "key": "locale",
+        "value": "en_GB",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-30T10:12:30.687Z",
+        "lastAccessed": "2026-12-30T10:12:30.687Z"
+    },
+    {
+        "key": "pas",
+        "value": "61598464911470%3AmqvwYm7q9g",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-30T10:12:30.687Z",
+        "lastAccessed": "2026-12-30T10:12:30.687Z"
+    },
+    {
+        "key": "vpd",
+        "value": "v1%3B892x412x1.4000000953674316",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-30T10:12:30.687Z",
+        "lastAccessed": "2026-12-30T10:12:30.687Z"
+    },
+    {
+        "key": "dpr",
+        "value": "1.4000000953674316",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-30T10:12:30.688Z",
+        "lastAccessed": "2026-12-30T10:12:30.688Z"
+    },
+    {
+        "key": "wd",
+        "value": "514x917",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-30T10:12:30.688Z",
+        "lastAccessed": "2026-12-30T10:12:30.688Z"
+    },
+    {
+        "key": "fr",
+        "value": "0uNQCbvmh4Ji6b2KE.AWdPXeSSNO742oMJ-vmSatXe7qaZlfDIRJolan3KgarqSru_qYc.BrHCgq..AAA.1.0.BrNNdm.AWfk4tdXTOQgDzioDYomk9kkd78",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-30T10:12:30.688Z",
+        "lastAccessed": "2026-12-30T10:12:30.688Z"
+    },
+    {
+        "key": "wl_cbv",
+        "value": "v2%3Bclient_version%3A3412%3Btimestamp%3A1798625399",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-30T10:12:30.688Z",
+        "lastAccessed": "2026-12-30T10:12:30.688Z"
+    },
+    {
+        "key": "fbl_st",
+        "value": "101217202%3BT%3A29977090",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-30T10:12:30.688Z",
+        "lastAccessed": "2026-12-30T10:12:30.688Z"
+    }
+]
